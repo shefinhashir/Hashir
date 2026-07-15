@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shefin Hashir</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+        font-family:Arial, Helvetica, sans-serif;
+        background:#f8f9fc;
+        color:#1f2937;
+        line-height:1.6;
+    }
+
+    a{
+        text-decoration:none;
+    }
+
+    img{
+        max-width:100%;
+        display:block;
+    }
+
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:auto;
+    }
+
+    /* Header */
+
+    header{
+        position:sticky;
+        top:0;
+        background:#ffffff;
+        box-shadow:0 2px 10px rgba(0,0,0,.08);
+        z-index:100;
+    }
+
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:18px 0;
+    }
+
+    .logo{
+        font-size:1.5rem;
+        font-weight:bold;
+        color:#2563eb;
+    }
+
+    .nav-links{
+        display:flex;
+        gap:25px;
+        list-style:none;
+    }
+
+    .nav-links a{
+        color:#1f2937;
+        font-weight:600;
+        transition:.3s;
+    }
+
+    .nav-links a:hover{
+        color:#2563eb;
+        transform:scale(1.05);
+    }
+
+    /* Hero */
+
+    .hero{
+        min-height:90vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        background:linear-gradient(135deg,#0f172a,#1e3a8a);
+        color:#fff;
+        padding:60px 20px;
+    }
+
+    .hero h1{
+        font-size:3rem;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:1.2rem;
+        margin-bottom:30px;
+        opacity:.95;
+    }
+
+    .btn{
+        display:inline-block;
+        padding:14px 28px;
+        background:#3b82f6;
+        color:#fff;
+        border-radius:8px;
+        font-weight:bold;
+        transition:.3s;
+    }
+
+    .btn:hover{
+        background:#2563eb;
+        transform:translateY(-3px) scale(1.03);
+    }
+
+    /* Sections */
+
+    section{
+        padding:80px 0;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:20px;
+        color:#0f172a;
+        font-size:2rem;
+    }
+
+    .section-text{
+        max-width:800px;
+        margin:auto;
+        text-align:center;
+        color:#4b5563;
+    }
+
+    /* Projects */
+
+    .projects-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:25px;
+        margin-top:40px;
+    }
+
+    .card{
+        background:#fff;
+        border-radius:12px;
+        overflow:hidden;
+        box-shadow:0 8px 18px rgba(0,0,0,.08);
+        transition:.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-6px);
+    }
+
+    .card img{
+        width:100%;
+        height:180px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:20px;
+    }
+
+    .card h3{
+        margin-bottom:10px;
+    }
+
+    .card p{
+        color:#555;
+        margin-bottom:18px;
+    }
+
+    .project-link{
+        color:#2563eb;
+        font-weight:bold;
+    }
+
+    .project-link:hover{
+        color:#1d4ed8;
+    }
+
+    /* Footer */
+
+    footer{
+        background:#0f172a;
+        color:#fff;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    footer a{
+        color:#60a5fa;
+    }
+
+    footer a:hover{
+        color:#93c5fd;
+    }
+
+    .social-links{
+        margin-top:15px;
+    }
+
+    .social-links a{
+        margin:0 10px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+        nav{
+            flex-direction:column;
+            gap:15px;
+        }
+
+        .nav-links{
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:15px;
+        }
+
+        .hero h1{
+            font-size:2.2rem;
+        }
+
+        .hero p{
+            font-size:1rem;
+        }
+
+    }
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">Shefin Hashir</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+    <div class="container">
+        <h1>Shefin Hashir</h1>
+        <p>Web Developer</p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<!-- About -->
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+
+        <p class="section-text">
+            Hello! I'm a passionate web developer who enjoys creating
+            modern, responsive, and user-friendly websites. I have experience
+            working with HTML, CSS, JavaScript, and modern web technologies.
+            My goal is to build clean, accessible, and visually appealing
+            digital experiences that solve real-world problems.
+        </p>
+    </div>
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+    <div class="container">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="card">
+                <img src="https://via.placeholder.com/600x400" alt="Project 1">
+
+                <div class="card-content">
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website showcasing
+                        skills, experience, and completed projects.
+                    </p>
+
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/600x400" alt="Project 2">
+
+                <div class="card-content">
+                    <h3>Business Landing Page</h3>
+
+                    <p>
+                        A modern landing page designed for startups with
+                        responsive layouts and clean UI components.
+                    </p>
+
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/600x400" alt="Project 3">
+
+                <div class="card-content">
+                    <h3>Task Management App</h3>
+
+                    <p>
+                        A productivity application that helps users organize,
+                        prioritize, and manage daily tasks efficiently.
+                    </p>
+
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+
+<footer id="contact">
+
+    <h2 style="color:white;">Contact Me</h2>
+
+    <p>Email:
+        <a href="mailto:shefinhashir@gmail.com">shefinhashir@gmail.com</a>
+    </p>
+
+    <p>Phone:
+        <a href="tel:+1234567890">+1 (234) 567-890</a>
+    </p>
+
+    <div class="social-links">
+        <a href="https://linkedin.com/in/shefinhashir" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/shefinhashir" target="_blank">GitHub</a> |
+        <a href="https://twitter.com/shefinhashir" target="_blank">Twitter</a>
+    </div>
+
+    <br>
+
+    <p>&copy; 2026 Shefin Hashir. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
